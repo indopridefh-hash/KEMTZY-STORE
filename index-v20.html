@@ -1,0 +1,2490 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#061b55">
+<title>KEMTZY STORE - JPM</title>
+
+<style>
+:root{
+ --blue:#0755d9;
+ --blue2:#00aaff;
+ --ink:#10264b;
+ --line:#d5e5fa;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ margin:0;
+ background:#edf4ff;
+ color:var(--ink);
+ font:14px Arial,sans-serif;
+}
+a{text-decoration:none;color:inherit}
+button,input{font:inherit}
+
+header{
+ background:linear-gradient(120deg,#020b2b,#062d85 60%,#008cff);
+ color:white;
+ padding:20px 14px 35px;
+ position:relative;
+ overflow:hidden;
+}
+header:before{
+ content:"";
+ position:absolute;
+ inset:0;
+ pointer-events:none;
+ background:repeating-linear-gradient(135deg,transparent 0 35px,#ffffff08 36px 38px);
+}
+.wrap{max-width:1100px;margin:auto;position:relative}
+.top{display:flex;align-items:center;gap:15px;flex-wrap:wrap}
+
+.logo{
+ width:125px;
+ height:125px;
+ flex-shrink:0;
+ border-radius:18px;
+ object-fit:cover;
+ border:3px solid #52caff;
+ box-shadow:0 0 25px #00aaff99;
+ background:#082b65;
+}
+
+.brand{flex:1;min-width:190px}
+.brand h1{
+ font-size:clamp(27px,5vw,48px);
+ font-weight:900;
+ font-style:italic;
+ margin:0;
+ letter-spacing:-1px;
+}
+.brand h1 span{color:#42d6ff}
+.brand p{
+ margin:6px 0;
+ color:#d5eaff;
+ letter-spacing:1px;
+ font-size:12px;
+}
+.badge{
+ display:inline-block;
+ padding:7px 12px;
+ border-radius:20px;
+ background:#087bea;
+ font-weight:bold;
+ font-size:11px;
+ border:1px solid #55caff;
+}
+.contact{display:flex;flex-direction:column;gap:8px}
+.contact a{
+ padding:10px 13px;
+ border:1px solid #ffffff55;
+ border-radius:12px;
+ font-weight:bold;
+ font-size:12px;
+ background:#ffffff0d;
+}
+.contact a:hover{background:#168cff}
+
+nav{
+ display:flex;
+ gap:6px;
+ margin-top:22px;
+ flex-wrap:wrap;
+}
+nav a{
+ flex:1;
+ text-align:center;
+ min-width:100px;
+ background:#061b55;
+ border:1px solid #168bff;
+ padding:11px 8px;
+ border-radius:10px;
+ font-weight:bold;
+ transition:.2s;
+}
+nav a:hover{
+ background:#087bea;
+ box-shadow:0 0 15px #00aaff77;
+ transform:translateY(-2px);
+}
+nav .testi{
+ background:linear-gradient(110deg,#008cff,#00c6ff);
+ border-color:#73eaff;
+ color:white;
+}
+
+.hero{padding:26px 0 0;max-width:700px}
+.hero h2{
+ font-size:clamp(28px,5vw,46px);
+ margin:0 0 8px;
+}
+.hero h2 span{color:#42d6ff}
+.hero p{color:#d8edff;line-height:1.7}
+
+/* PROMOSI JPM */
+.promo-jpm{
+ margin-top:22px;
+ padding:20px;
+ border-radius:18px;
+ background:linear-gradient(135deg,#03143e,#063b9e,#008cff);
+ border:1px solid #27baff;
+ color:white;
+ box-shadow:0 8px 30px #001e5570;
+}
+.promo-title{
+ text-align:center;
+ padding-bottom:15px;
+ border-bottom:1px solid #ffffff35;
+}
+.promo-title span{
+ color:#55d9ff;
+ font-weight:900;
+ letter-spacing:2px;
+}
+.promo-title h2{
+ font-size:clamp(23px,5vw,35px);
+ margin:10px 0;
+ font-weight:900;
+ font-style:italic;
+}
+.promo-title p{
+ color:#8ce5ff;
+ font-weight:bold;
+ letter-spacing:2px;
+ font-size:11px;
+}
+.promo-content{
+ max-width:850px;
+ margin:auto;
+ padding-top:12px;
+}
+.promo-content h3{
+ color:#5bdcff;
+ font-size:16px;
+}
+.promo-content p{
+ font-size:13px;
+ line-height:1.9;
+ color:#e3f2ff;
+}
+.promo-highlight{
+ background:#ffffff12;
+ border:1px solid #4bcaff;
+ border-radius:12px;
+ padding:14px;
+ margin:15px 0;
+ font-size:13px;
+ line-height:1.8;
+}
+.promo-highlight h3{margin-top:0}
+.promo-button{
+ display:block;
+ text-align:center;
+ padding:13px;
+ border-radius:10px;
+ background:linear-gradient(100deg,#00aaff,#0755d9);
+ color:white;
+ font-weight:900;
+ box-shadow:0 0 15px #00aaff55;
+}
+
+main{
+ max-width:1100px;
+ margin:auto;
+ padding:16px 12px 35px;
+}
+.layout{
+ display:grid;
+ grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+ gap:16px;
+ align-items:start;
+}
+.card{
+ background:#fff;
+ border:1px solid var(--line);
+ border-radius:15px;
+ overflow:hidden;
+ box-shadow:0 5px 18px #063a8512;
+ margin-bottom:13px;
+}
+.card-head{
+ background:linear-gradient(110deg,#062b80,#087bea);
+ color:white;
+ padding:14px 16px;
+ font-size:17px;
+ font-weight:900;
+}
+.card-head small{
+ display:block;
+ font-weight:normal;
+ font-size:12px;
+ margin-top:5px;
+ color:#d5eaff;
+}
+.card-body{padding:12px}
+table{width:100%;border-collapse:collapse}
+th{
+ font-size:10px;
+ text-align:left;
+ background:#e8f3ff;
+ padding:9px 6px;
+ color:#315b8e;
+}
+td{
+ padding:8px 6px;
+ border-bottom:1px solid #e6edf8;
+ font-size:12px;
+}
+tr:last-child td{border-bottom:0}
+.price{
+ font-weight:900;
+ color:#0878e8;
+ white-space:nowrap;
+}
+.order{
+ background:linear-gradient(110deg,#078cff,#0647bd);
+ color:white;
+ border:0;
+ border-radius:6px;
+ padding:6px 10px;
+ font-size:10px;
+ font-weight:900;
+ cursor:pointer;
+}
+.order:hover,.primary:hover,.mini-btn:hover{filter:brightness(1.15)}
+.muted{
+ font-size:11px;
+ color:#62758d;
+ line-height:1.6;
+}
+.steps{display:grid;gap:9px}
+.step{
+ display:flex;
+ align-items:center;
+ gap:10px;
+ border:1px solid var(--line);
+ border-radius:10px;
+ padding:11px;
+}
+.num{
+ width:30px;
+ height:30px;
+ flex-shrink:0;
+ border-radius:50%;
+ display:grid;
+ place-items:center;
+ background:linear-gradient(120deg,#087bea,#00baff);
+ color:white;
+ font-weight:bold;
+}
+.step b{display:block;font-size:13px}
+.step small{
+ display:block;
+ color:#667b99;
+ margin-top:3px;
+}
+.rules{
+ display:grid;
+ grid-template-columns:repeat(2,minmax(0,1fr));
+ gap:12px;
+}
+.rules ul{padding-left:18px;margin:8px 0}
+.rules li{
+ margin:8px 0;
+ font-size:12px;
+ line-height:1.55;
+}
+.notice{
+ padding:13px;
+ border-radius:11px;
+ background:#edf6ff;
+ border:1px solid #b8d9ff;
+ font-size:12px;
+ line-height:1.6;
+}
+
+/* ANTREAN, PROSES, BERHASIL & CEK ANTREAN */
+.queue-tabs{
+ display:flex;
+ gap:6px;
+ flex-wrap:wrap;
+ margin-bottom:10px;
+}
+.queue-tab{
+ flex:1;
+ min-width:85px;
+ padding:8px 8px;
+ border-radius:8px;
+ border:1px solid #b8d9ff;
+ background:#edf6ff;
+ color:#0755b8;
+ font-size:11px;
+ font-weight:900;
+ cursor:pointer;
+ text-align:center;
+}
+.queue-tab.active{
+ background:linear-gradient(110deg,#078cff,#0647bd);
+ color:#fff;
+ border-color:#0755d9;
+}
+.check-box{
+ display:flex;
+ gap:6px;
+ margin-bottom:10px;
+ flex-wrap:wrap;
+}
+.check-box input{
+ flex:1;
+ min-width:150px;
+ padding:9px 10px;
+ border:1px solid #cdddf0;
+ border-radius:8px;
+ font-size:12px;
+}
+.mini-btn{
+ background:linear-gradient(110deg,#078cff,#0647bd);
+ color:#fff;
+ border:0;
+ border-radius:8px;
+ padding:9px 12px;
+ font-size:11px;
+ font-weight:900;
+ cursor:pointer;
+}
+.mini-btn.ghost{
+ background:#edf6ff;
+ color:#0755b8;
+ border:1px solid #b8d9ff;
+}
+.status-badge{
+ display:inline-block;
+ padding:3px 8px;
+ border-radius:999px;
+ font-size:10px;
+ font-weight:900;
+ text-transform:uppercase;
+}
+.st-menunggu{background:#fff4d6;color:#9a5b00;border:1px solid #f2c866}
+.st-proses{background:#e0f2ff;color:#0654a8;border:1px solid #7cc4fa}
+.st-berhasil{background:#dcfce7;color:#146c38;border:1px solid #6ee7a0}
+.check-result{
+ padding:10px;
+ border-radius:10px;
+ background:#f5f9ff;
+ border:1px solid #d5e5fa;
+ font-size:12px;
+ line-height:1.6;
+ margin-bottom:10px;
+}
+.empty-msg{
+ text-align:center;
+ padding:14px 8px;
+ color:#62758d;
+ font-size:12px;
+}
+
+footer{
+ text-align:center;
+ padding:24px 12px;
+ background:#020b2b;
+ color:#d5e9ff;
+ font-size:12px;
+ line-height:2;
+ border-top:2px solid #087bea;
+}
+footer b{color:#48ceff}
+footer a{color:#62d9ff;font-weight:bold}
+
+/* MODAL ORDER */
+.overlay{
+ position:fixed;
+ inset:0;
+ background:#00102be0;
+ display:none;
+ align-items:center;
+ justify-content:center;
+ padding:12px;
+ z-index:10;
+ overflow:auto;
+}
+.overlay.show{display:flex}
+.modal{
+ width:min(100%,520px);
+ max-height:95vh;
+ overflow:auto;
+ background:white;
+ border-radius:16px;
+ box-shadow:0 20px 60px #0007;
+}
+.modal-head{
+ background:linear-gradient(110deg,#062b80,#087bea);
+ color:white;
+ padding:16px;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ gap:10px;
+}
+.modal-head h2{margin:0;font-size:20px}
+.modal-head p{
+ margin:5px 0 0;
+ color:#d5eaff;
+ font-size:12px;
+}
+.close{
+ width:35px;
+ height:35px;
+ border:1px solid #ffffff55;
+ background:#ffffff15;
+ color:white;
+ border-radius:9px;
+ font-size:23px;
+ cursor:pointer;
+}
+.modal-body{
+ padding:15px;
+ display:grid;
+ gap:12px;
+}
+.summary{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:8px;
+}
+.info{
+ background:#eff7ff;
+ border:1px solid #d2e6ff;
+ border-radius:9px;
+ padding:10px;
+ min-width:0;
+}
+.info small{
+ display:block;
+ color:#637b99;
+ font-size:11px;
+ margin-bottom:5px;
+}
+.info b{
+ color:#0755b8;
+ overflow-wrap:anywhere;
+ font-size:13px;
+}
+.field label{
+ display:block;
+ font-weight:bold;
+ font-size:12px;
+ margin-bottom:6px;
+}
+.field input{
+ width:100%;
+ padding:11px;
+ border:1px solid #cdddf0;
+ border-radius:9px;
+}
+.payments{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:8px;
+}
+.payment{
+ display:flex;
+ align-items:center;
+ gap:8px;
+ border:1px solid #d9e7f7;
+ border-radius:9px;
+ padding:10px;
+ font-size:12px;
+ font-weight:bold;
+ cursor:pointer;
+}
+.payment input{accent-color:#087bea}
+.paynote{
+ padding:10px;
+ border-radius:9px;
+ background:#eff7ff;
+ color:#48617e;
+ font-size:11px;
+ line-height:1.6;
+}
+.primary{
+ width:100%;
+ padding:13px;
+ background:linear-gradient(110deg,#078cff,#063da5);
+ border:0;
+ border-radius:10px;
+ color:white;
+ font-weight:900;
+ cursor:pointer;
+}
+
+@media(max-width:760px){
+ .layout{grid-template-columns:1fr}
+ .contact{
+  width:100%;
+  flex-direction:row;
+  flex-wrap:wrap;
+ }
+ .contact a{flex:1;text-align:center}
+ .rules{grid-template-columns:1fr}
+}
+@media(max-width:390px){
+ .logo{width:95px;height:95px}
+ .promo-jpm{padding:14px}
+ .payments,.summary{grid-template-columns:1fr}
+ td{padding:8px 4px;font-size:11px}
+ .order{padding:6px 7px}
+}
+
+/* TAMPILAN MENCOLOK KHUSUS BLOK ANTREAN */
+#status-menu.queue-spotlight{
+ border:2px solid #00aaff;
+ box-shadow:0 12px 34px rgba(6,43,128,0.22), 0 0 0 3px rgba(0,170,255,0.16);
+ background:#ffffff;
+ position:relative;
+}
+#status-menu.queue-spotlight .card-head{
+ background:linear-gradient(115deg,#021242,#0755d9 55%,#00baff);
+ border-bottom:2px solid #6be4ff;
+}
+#status-menu.queue-spotlight .queue-pill-live{
+ display:inline-block;
+ margin-left:6px;
+ padding:2px 8px;
+ border-radius:999px;
+ background:#42d6ff;
+ color:#03143e;
+ font-size:10px;
+ font-weight:900;
+ letter-spacing:0.6px;
+ vertical-align:middle;
+}
+#status-menu.queue-spotlight .queue-kpi-strip{
+ display:grid;
+ grid-template-columns:repeat(3,minmax(0,1fr));
+ gap:8px;
+ margin-bottom:10px;
+}
+#status-menu.queue-spotlight .queue-kpi{
+ background:linear-gradient(145deg,#eef6ff,#dbeeff);
+ border:1px solid #96cbff;
+ border-radius:10px;
+ padding:8px 10px;
+ text-align:center;
+}
+#status-menu.queue-spotlight .queue-kpi strong{
+ display:block;
+ font-size:16px;
+ font-weight:900;
+ color:#04338a;
+}
+#status-menu.queue-spotlight .queue-kpi span{
+ font-size:10px;
+ font-weight:bold;
+ color:#2b5d99;
+ text-transform:uppercase;
+}
+#status-menu.queue-spotlight .check-box{
+ background:#eaf4ff;
+ border:1px solid #9fd0ff;
+ padding:10px;
+ border-radius:10px;
+}
+#status-menu.queue-spotlight .check-result{
+ background:linear-gradient(135deg,#041b5c,#0746b8);
+ color:#eaf6ff;
+ border:1px solid #48ceff;
+}
+#status-menu.queue-spotlight .check-result b{
+ color:#6be4ff;
+}
+#status-menu.queue-spotlight .queue-tab{
+ border-width:1.5px;
+}
+#status-menu.queue-spotlight .queue-tab.active{
+ box-shadow:0 4px 12px rgba(7,85,217,0.32);
+}
+#status-menu.queue-spotlight thead th{
+ background:#062b80;
+ color:#e6f4ff;
+}
+@media(max-width:460px){
+ #status-menu.queue-spotlight .queue-kpi-strip{
+  grid-template-columns:1fr;
+ }
+}
+
+
+/* TAMPILAN AWAL (LANDING SCREEN) & TRANSISI KE LIST HARGA */
+body.landing-mode main,
+body.landing-mode footer,
+body.landing-mode nav,
+body.landing-mode .hero{
+ display:none;
+}
+body.landing-mode header{
+ min-height:100vh;
+ display:flex;
+ align-items:center;
+ padding-bottom:28px;
+}
+body.landing-mode .wrap{
+ width:100%;
+}
+body.landing-mode .promo-jpm{
+ margin-top:16px;
+}
+
+
+/* TAMPILAN LEBIH RAPI & TOMBOL BIRU-HITAM BERAKSEN PETIR */
+.promo-button,
+.order,
+.primary,
+.mini-btn:not(.ghost),
+.queue-tab.active{
+ position:relative;
+ overflow:hidden;
+ background:linear-gradient(135deg,#040918 0%,#061e5c 52%,#008cff 100%) !important;
+ color:#ffffff !important;
+ border:1px solid #48ceff !important;
+ box-shadow:0 4px 16px rgba(2,11,43,0.45), inset 0 1px 0 rgba(120,235,255,0.35);
+ transition:transform .18s ease, box-shadow .18s ease, filter .18s ease;
+}
+.promo-button::after,
+.order::after,
+.primary::after,
+.mini-btn:not(.ghost)::after,
+.queue-tab.active::after{
+ content:"⚡";
+ margin-left:5px;
+ font-size:0.92em;
+ color:#6be4ff;
+ text-shadow:0 0 8px rgba(66,214,255,0.9);
+ display:inline-block;
+}
+.promo-button:hover,
+.order:hover,
+.primary:hover,
+.mini-btn:not(.ghost):hover,
+.queue-tab.active:hover{
+ transform:translateY(-1px);
+ box-shadow:0 6px 22px rgba(0,170,255,0.42), 0 0 14px rgba(66,214,255,0.35);
+ filter:brightness(1.1) !important;
+}
+.promo-button:active,
+.order:active,
+.primary:active,
+.mini-btn:not(.ghost):active,
+.queue-tab.active:active{
+ transform:translateY(0);
+}
+.order{
+ padding:6px 9px;
+ border-radius:7px;
+ letter-spacing:0.3px;
+}
+.promo-button{
+ border-radius:12px;
+ padding:14px 16px;
+ letter-spacing:0.4px;
+}
+.card{
+ box-shadow:0 8px 24px rgba(4,25,84,0.12);
+}
+.card-head{
+ border-bottom:1px solid rgba(115,234,255,0.32);
+}
+
+
+/* LATAR BELAKANG & KARTU BERAKSEN AGAR TIDAK PUTIH POLOS */
+body:not(.landing-mode){
+ background-color:#e6f0ff;
+ background-image:
+  radial-gradient(circle at 12% 10%, rgba(0,170,255,0.14) 0%, transparent 38%),
+  radial-gradient(circle at 88% 24%, rgba(7,85,217,0.12) 0%, transparent 42%),
+  repeating-linear-gradient(135deg, rgba(6,43,128,0.025) 0 28px, transparent 28px 56px);
+}
+main .card{
+ background:linear-gradient(180deg,#ffffff 0%,#f7fbff 100%);
+ border:1px solid #bdd7fa;
+}
+main .card-body{
+ background-image:radial-gradient(circle at top right, rgba(66,214,255,0.06), transparent 55%);
+}
+main tr:nth-child(even) td{
+ background-color:rgba(232,243,255,0.45);
+}
+main .step{
+ background:linear-gradient(135deg,#ffffff 0%,#f2f8ff 100%);
+ border-color:#c6defc;
+}
+#status-menu.queue-spotlight{
+ background:linear-gradient(180deg,#f9fcff 0%,#eef6ff 100%);
+}
+
+
+/* QRIS OTOMATIS SESUAI NOMINAL */
+.qris-box{
+ display:grid;
+ gap:10px;
+ padding:12px;
+ border-radius:12px;
+ background:linear-gradient(145deg,#eef6ff,#f8fbff);
+ border:1px solid #96cbff;
+}
+.qris-top{
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ gap:8px;
+ flex-wrap:wrap;
+}
+.qris-amount{
+ font-size:15px;
+ font-weight:900;
+ color:#04338a;
+}
+.qris-tag{
+ font-size:10px;
+ font-weight:900;
+ padding:3px 8px;
+ border-radius:999px;
+ background:#062b80;
+ color:#6be4ff;
+ border:1px solid #48ceff;
+}
+.qris-canvas-wrap{
+ display:flex;
+ flex-direction:column;
+ align-items:center;
+ gap:8px;
+ padding:10px;
+ border-radius:10px;
+ background:#ffffff;
+ border:1px dashed #69b8ff;
+}
+.qris-canvas-wrap canvas{
+ width:188px;
+ height:188px;
+ max-width:100%;
+ image-rendering:pixelated;
+}
+.qris-payload-row{
+ display:flex;
+ gap:6px;
+ align-items:center;
+ flex-wrap:wrap;
+}
+.qris-payload-code{
+ flex:1;
+ min-width:160px;
+ font-family:monospace;
+ font-size:11px;
+ background:#ffffff;
+ border:1px solid #cdddf0;
+ border-radius:8px;
+ padding:7px 9px;
+ color:#10264b;
+ overflow-wrap:anywhere;
+}
+
+
+/* GATEWAY OTOMATIS & KUNCI TOMBOL PESAN */
+.gw-status-banner{
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ gap:8px;
+ flex-wrap:wrap;
+ padding:9px 11px;
+ border-radius:10px;
+ background:#fff4d6;
+ border:1px solid #f2c866;
+ color:#7c4700;
+ font-size:12px;
+ font-weight:bold;
+}
+.gw-status-banner.paid{
+ background:#dcfce7;
+ border-color:#6ee7a0;
+ color:#146c38;
+}
+.gw-btn-row{
+ display:flex;
+ gap:8px;
+ flex-wrap:wrap;
+}
+.primary:disabled{
+ opacity:0.5;
+ cursor:not-allowed;
+ filter:grayscale(0.35) !important;
+ transform:none !important;
+ box-shadow:none !important;
+}
+.primary:disabled::after{
+ opacity:0.5;
+}
+
+</style>
+</head>
+
+<body class="landing-mode">
+
+<header>
+<div class="wrap">
+
+ <div class="top">
+
+  <img class="logo"
+       src="logo-kemtzy.jpg"
+       alt="Logo asli KEMTZY STORE">
+
+  <div class="brand">
+   <h1>KEMTZY <span>STORE</span></h1>
+   <p>JASA PUSH MEMBER • JPM • TOP UP • DLL</p>
+   <span class="badge">◆ AMAN • CEPAT • TERPERCAYA</span>
+  </div>
+
+  <div class="contact">
+   <a href="https://wa.me/628884798642"
+      target="_blank" rel="noopener">
+    WhatsApp Admin<br>+628884798642
+   </a>
+
+   <a href="https://t.me/kemtzypedia"
+      target="_blank" rel="noopener">
+    Telegram Admin<br>@kemtzypedia
+   </a>
+  </div>
+
+ </div>
+
+ <!-- PROMOSI JPM -->
+ <section class="promo-jpm">
+
+  <div class="promo-title">
+   <span>👑 KEMTZY STORE</span>
+   <h2>JASA PUSH MEMBER JPM</h2>
+   <p>LEVEL UP YOUR GROUP WITH KEMTZY!</p>
+  </div>
+
+  <div class="promo-content">
+
+   <h3>🚀 BUTUH MEMBER UNTUK GRUP WHATSAPP KAMU?</h3>
+
+   <p>
+    KEMTZY STORE hadir menyediakan layanan Jasa Push Member
+    (JPM) untuk membantu mengembangkan komunitas dan
+    memperluas jangkauan grup WhatsApp kamu. Pilih paket
+    sesuai kebutuhan, lalu kirim detail pesanan langsung
+    kepada admin.
+   </p>
+
+   <p>
+    💎 <b>JPM TARGET MEMBER</b><br>
+    Tersedia pilihan target mulai dari 50 hingga 1.025 member
+    sesuai daftar harga. Kamu bisa memilih jumlah target
+    yang paling sesuai dengan kebutuhan grup.
+   </p>
+
+   <p>
+    ⚡ <b>JPM NO TARGET</b><br>
+    Pilih layanan berdasarkan estimasi waktu pengerjaan
+    yang tersedia. Cocok untuk kamu yang ingin memilih
+    paket berdasarkan durasi.
+   </p>
+
+   <p>
+    🔥 <b>KENAPA ORDER DI KEMTZY STORE?</b><br>
+    • Pilihan paket beragam dan harga ditampilkan dengan jelas.<br>
+    • Form pemesanan praktis dan mudah digunakan.<br>
+    • Detail pesanan disiapkan otomatis untuk dikirim ke admin.<br>
+    • Bisa konfirmasi melalui WhatsApp atau Telegram.<br>
+    • Admin dapat membantu menjelaskan paket sebelum kamu
+      melakukan pembayaran.
+   </p>
+
+   <div class="promo-highlight">
+    <h3>🔥 SIAP RAMAIKAN GRUP KAMU?</h3>
+    Pilih paket JPM favoritmu, tekan tombol ORDER, isi detail
+    pesanan, lalu tunggu konfirmasi admin. Pastikan kamu
+    membaca peraturan dan ketentuan sebelum melakukan
+    pemesanan.
+   </div>
+
+   <a class="promo-button" id="enter-store-btn" href="#harga">
+    LIHAT LIST HARGA JPM →
+   </a>
+
+  </div>
+ </section>
+
+ <nav>
+  <a href="#" id="back-landing-btn">⌂ Beranda</a>
+  <a href="#harga">☷ List Harga</a>
+  <a href="#antrean">🕒 Antrean & Estimasi</a>
+  <a href="#cara">🛒 Cara Order</a>
+  <a href="#aturan">⚠ Peraturan</a>
+  <a href="#ketentuan">ⓘ Ketentuan</a>
+
+  <a class="testi"
+     href="https://whatsapp.com/channel/0029VbERg6QDTkK0vXuAwC2K"
+     target="_blank" rel="noopener">
+   ★ TESTIMONI
+  </a>
+ </nav>
+
+ <div class="hero">
+  <h2>JPM <span>KEMTZY STORE</span></h2>
+
+  <p>
+   Pilih paket yang kamu inginkan. Tekan ORDER untuk melihat
+   detail harga, tanggal, nomor antrean, serta pilihan metode
+   pembayaran sebelum mengirim pesanan ke admin.
+  </p>
+ </div>
+
+</div>
+</header>
+
+<main>
+<div class="layout">
+
+<section id="harga">
+
+ <article class="card">
+  <div class="card-head">
+   ▤ LIST HARGA JPM
+   <small>Pilih target jumlah member yang kamu inginkan.</small>
+  </div>
+
+  <div class="card-body">
+   <table>
+    <thead>
+     <tr>
+      <th>HARGA</th>
+      <th>TARGET MEMBER</th>
+      <th>ORDER</th>
+     </tr>
+    </thead>
+    <tbody id="target-list"></tbody>
+   </table>
+  </div>
+ </article>
+
+ <article class="card">
+  <div class="card-head">
+   ◷ JPM NO TARGET
+   <small>Pilih estimasi waktu yang diinginkan.</small>
+  </div>
+
+  <div class="card-body">
+   <table>
+    <thead>
+     <tr>
+      <th>HARGA</th>
+      <th>ESTIMASI</th>
+      <th>ORDER</th>
+     </tr>
+    </thead>
+    <tbody id="time-list"></tbody>
+   </table>
+
+   <p class="muted">
+    Estimasi merupakan perkiraan. Hubungi admin untuk
+    konfirmasi sebelum order.
+   </p>
+  </div>
+ </article>
+
+</section>
+
+<section id="antrean">
+
+ <!-- MENU ANTREAN, PROSES, BERHASIL & CEK ANTREAN -->
+ <article class="card queue-spotlight" id="status-menu">
+  <div class="card-head">
+   ⚡ ANTREAN, PROSES, BERHASIL &amp; ESTIMASI <span class="queue-pill-live">LIVE TRACKER</span>
+   <small>Pantau status pesanan, estimasi waktu pengerjaan, dan cek nomor antrean secara langsung.</small>
+  </div>
+
+  <div class="notice" style="margin:12px 12px 0">
+   <b>INFO PROSES JPM:</b> Setiap pesanan yang masuk akan melalui alur status:
+   <b>MENUNGGU</b> (pesanan tercatat &amp; menunggu konfirmasi/antrean),
+   <b>PROSES</b> (pengerjaan push member sedang berjalan sesuai estimasi paket), dan
+   <b>BERHASIL</b> (proses selesai). Kamu bisa melihat daftarnya di tab di bawah atau mencari nomor antreanmu lewat <b>CEK ANTREAN</b>.
+  </div>
+
+  <div class="card-body">
+
+   <!-- CEK ANTREAN -->
+   <div class="check-box">
+    <input id="cek-input" type="text"
+           placeholder="Cek no antrean (contoh: KZ-2026...)">
+    <button class="mini-btn" id="cek-btn" type="button">CEK ANTREAN</button>
+    <button class="mini-btn ghost" id="sync-btn" type="button">PERBARUI STATUS</button>
+   </div>
+
+   <div class="check-result" id="cek-result">
+    Masukkan nomor antrean lalu tekan <b>CEK ANTREAN</b> untuk melihat status &amp; estimasi waktu.
+   </div>
+
+   <!-- RINGKASAN CEPAT ANTREAN -->
+   <div class="queue-kpi-strip" aria-label="Ringkasan antrean">
+    <div class="queue-kpi">
+     <strong id="kpi-all">0</strong>
+     <span>Total Antrean</span>
+    </div>
+    <div class="queue-kpi">
+     <strong id="kpi-proses">0</strong>
+     <span>Sedang Proses</span>
+    </div>
+    <div class="queue-kpi">
+     <strong id="kpi-berhasil">0</strong>
+     <span>Berhasil</span>
+    </div>
+   </div>
+
+   <!-- MENU TAB: SEMUA / PROSES / BERHASIL -->
+   <div class="queue-tabs" role="tablist">
+    <button class="queue-tab active" data-tab="all" type="button">
+     SEMUA ANTREAN (<span id="cnt-all">0</span>)
+    </button>
+    <button class="queue-tab" data-tab="proses" type="button">
+     PROSES (<span id="cnt-proses">0</span>)
+    </button>
+    <button class="queue-tab" data-tab="berhasil" type="button">
+     BERHASIL (<span id="cnt-berhasil">0</span>)
+    </button>
+   </div>
+
+   <table>
+    <thead>
+     <tr>
+      <th>ANTREAN &amp; PAKET</th>
+      <th>ESTIMASI / WAKTU</th>
+      <th>STATUS</th>
+     </tr>
+    </thead>
+    <tbody id="queue-tbody"></tbody>
+   </table>
+
+   <p class="muted" style="margin-top:10px">
+    Status <b>PROSES</b> dan <b>BERHASIL</b> diperbarui otomatis atau lewat tombol <b>PERBARUI STATUS</b> setelah admin mengubah status pesanan.
+   </p>
+
+  </div>
+ </article>
+
+ <article class="card" id="cara">
+  <div class="card-head">
+   🛒 CARA ORDER
+   <small>Langkah pemesanan KEMTZY STORE.</small>
+  </div>
+
+  <div class="card-body steps">
+
+   <div class="step">
+    <span class="num">1</span>
+    <div>
+     <b>Pilih harga</b>
+     <small>Pilih paket target member atau no target.</small>
+    </div>
+   </div>
+
+   <div class="step">
+    <span class="num">2</span>
+    <div>
+     <b>Isi detail order</b>
+     <small>Periksa tanggal, nomor antrean, harga, dan link grup.</small>
+    </div>
+   </div>
+
+   <div class="step">
+    <span class="num">3</span>
+    <div>
+     <b>Pilih pembayaran</b>
+     <small>Pilih metode dan konfirmasi detailnya ke admin.</small>
+    </div>
+   </div>
+
+   <div class="step">
+    <span class="num">4</span>
+    <div>
+     <b>Kirim Pesanan</b>
+     <small>Pesanan langsung diproses dan dicatat ke daftar antrean.</small>
+    </div>
+   </div>
+
+  </div>
+ </article>
+
+ <article class="card" id="aturan">
+  <div class="card-head">⚠ PERATURAN SELAMA PROSES</div>
+
+  <div class="card-body rules">
+
+   <div>
+    <b>1. Persetujuan masuk grup</b>
+    <ul>
+     <li>Matikan persetujuan masuk grup sebelum proses dimulai.</li>
+     <li>Jika fitur dinyalakan selama proses, layanan bisa dihentikan.</li>
+    </ul>
+   </div>
+
+   <div>
+    <b>2. Dilarang kick member</b>
+    <ul>
+     <li>Jangan kick member selama proses berlangsung.</li>
+     <li>Jika terjadi kendala, hubungi admin.</li>
+    </ul>
+   </div>
+
+   <div>
+    <b>3. Dilarang mengganti link</b>
+    <ul>
+     <li>Jangan mengganti link grup selama proses.</li>
+     <li>Jika link bermasalah, kirim link baru dan tunggu persetujuan admin.</li>
+    </ul>
+   </div>
+
+   <div>
+    <b>4. Dilarang JPM tambahan</b>
+    <ul>
+     <li>Hindari menjalankan JPM dari pihak lain bersamaan dengan proses ini.</li>
+     <li>Member dari sumber lain dapat memengaruhi hitungan target.</li>
+    </ul>
+   </div>
+
+   <div>
+    <b>5. Pergantian grup</b>
+    <ul>
+     <li>Grup tidak dapat diganti selama proses, kecuali disetujui admin karena kendala.</li>
+     <li>Sertakan screenshot jika grup terkena ban atau tinjauan.</li>
+    </ul>
+   </div>
+
+   <div>
+    <b>6. Cek link secara berkala</b>
+    <ul>
+     <li>Pastikan link tetap aktif.</li>
+     <li>Segera hubungi admin jika link rusak.</li>
+    </ul>
+   </div>
+
+  </div>
+ </article>
+
+ <article class="card" id="ketentuan">
+  <div class="card-head">
+   ⓘ KETENTUAN MEMBER & PEMBAYARAN
+  </div>
+
+  <div class="card-body">
+
+   <ul class="rules">
+    <li>Member dapat keluar sewaktu-waktu dan tidak semuanya langsung aktif.</li>
+    <li>Estimasi dapat berubah mengikuti kondisi traffic grup.</li>
+    <li>Simpan bukti transfer dan konfirmasikan pembayaran ke admin.</li>
+    <li>Pastikan paket, nominal, dan link grup benar sebelum mengirim pesanan.</li>
+   </ul>
+
+   <div class="notice">
+    <b>PERHATIAN:</b> Jangan transfer sebelum detail pembayaran
+    dikonfirmasi admin. Pastikan nama penerima dan nominal benar.
+    Pengajuan komplain mengikuti ketentuan yang disepakati
+    dengan admin sebelum order.
+   </div>
+
+  </div>
+ </article>
+
+</section>
+</div>
+</main>
+
+<footer>
+ <b>KEMTZY STORE</b><br>
+ JASA PUSH MEMBER • JPM • TOP UP • DLL<br>
+ WhatsApp: +628884798642 · Telegram: @kemtzypedia<br>
+
+ <a href="https://whatsapp.com/channel/0029VbERg6QDTkK0vXuAwC2K"
+    target="_blank" rel="noopener">
+  TESTIMONI JPM BY KEMTZY STORE
+ </a>
+</footer>
+
+<!-- MODAL PEMESANAN -->
+<div class="overlay" id="overlay" role="dialog" aria-modal="true">
+
+ <div class="modal">
+
+  <div class="modal-head">
+   <div>
+    <h2>DETAIL PESANAN</h2>
+    <p>Periksa detail order dan pilih metode pembayaran.</p>
+   </div>
+
+   <button class="close" id="close" type="button">×</button>
+  </div>
+
+  <form class="modal-body" id="order-form">
+
+   <div class="summary">
+    <div class="info">
+     <small>Nomor antrean</small>
+     <b id="queue">-</b>
+    </div>
+
+    <div class="info">
+     <small>Tanggal order</small>
+     <b id="date">-</b>
+    </div>
+
+    <div class="info">
+     <small>Paket / layanan</small>
+     <b id="package">-</b>
+    </div>
+
+    <div class="info">
+     <small>Total harga</small>
+     <b id="price">-</b>
+    </div>
+   </div>
+
+   <div class="field">
+    <label for="buyer">Nama pemesan</label>
+    <input id="buyer" required maxlength="80"
+           placeholder="Masukkan nama kamu">
+   </div>
+
+   <div class="field">
+    <label for="group">Link grup WhatsApp <span style="color:red;">*</span></label>
+    <input id="group" required type="url"
+           placeholder="https://chat.whatsapp.com/...">
+   </div>
+
+   <div>
+    <b style="font-size:13px">PILIH METODE PEMBAYARAN</b>
+
+    <div class="payments" style="margin-top:8px">
+
+     <label class="payment">
+      <input type="radio" name="payment"
+             value="QRIS" checked required>
+      QRIS
+     </label>
+
+    </div>
+   </div>
+
+   <div class="gw-status-banner" id="gw-status-banner">
+    <span id="gw-status-label">Status Bayar: MENUNGGU PEMBAYARAN (Tombol pesan terkunci)</span>
+    <span id="gw-ref-label" class="muted">Ref: -</span>
+   </div>
+
+   <div class="qris-box" id="paynote">
+    <div class="qris-top">
+     <span class="qris-amount" id="qris-amount-text">Nominal QRIS: Rp0</span>
+     <span class="qris-tag">FORCEPAY QRIS</span>
+    </div>
+    <div class="qris-canvas-wrap">
+     <canvas id="qris-canvas" width="210" height="210" aria-label="Kode QRIS sesuai nominal"></canvas>
+     <small class="muted" id="qris-meta-text">Meminta QRIS dari ForcePay...</small>
+    </div>
+    <div class="qris-payload-row">
+     <code class="qris-payload-code" id="qris-payload-text">-</code>
+     <button class="mini-btn ghost" id="copy-qris-btn" type="button">SALIN KODE</button>
+    </div>
+    <div class="gw-btn-row">
+     <button class="mini-btn" id="gw-check-btn" type="button">CEK STATUS BAYAR</button>
+    </div>
+   </div>
+
+   <button class="primary" id="submit-btn" type="submit" disabled>
+    KIRIM PESANAN
+   </button>
+
+   <p class="muted">
+    Pesanan akan langsung dikirim ke admin KEMTZY STORE.
+    Nomor antrean dibuat otomatis saat form dikirim
+    dan tampil di menu antrean.
+   </p>
+
+  </form>
+ </div>
+</div>
+
+<script>
+"use strict";
+
+const BOT_TOKEN="8393940767:AAG1_AdBA5tHRzkb1gASX2Lq494da0i4Ujs";
+const CHAT_ID="7261748703";
+const STORAGE_KEY="kemtzy_antrean_v1";
+const OFFSET_KEY="kemtzy_tg_offset_v1";
+
+const target=[
+ [10000,"50 member"],
+ [11000,"60 member"],
+ [12000,"70 member"],
+ [13000,"80 member"],
+ [14000,"100 member"],
+ [15000,"120 member"],
+ [25000,"250 member"],
+ [35000,"380 member"],
+ [45000,"500 member"],
+ [55000,"650 member"],
+ [65000,"780 member"],
+ [75000,"900 member"],
+ [85000,"1.025 member"]
+];
+
+const times=[
+ [10000,"4 hari"],
+ [11000,"5 hari"],
+ [12000,"6 hari"],
+ [13000,"7 hari"],
+ [14000,"8 hari"],
+ [15000,"10 hari"],
+ [25000,"20 hari"],
+ [35000,"30 hari"],
+ [45000,"40 hari"],
+ [55000,"50 hari"],
+ [65000,"60 jam"],
+ [75000,"70 hari"],
+ [85000,"80 hari"]
+];
+
+const rupiah=n=>"Rp"+n.toLocaleString("id-ID");
+
+function makeQueue(d){
+ const p=n=>String(n).padStart(2,"0");
+
+ return "KZ-"+
+ d.getFullYear()+
+ p(d.getMonth()+1)+
+ p(d.getDate())+"-"+
+ p(d.getHours())+
+ p(d.getMinutes())+
+ p(d.getSeconds());
+}
+
+function getDefaultEstimate(service,label){
+ if(service==="JPM No Target"){
+  return label;
+ }
+ const match=target.find(([,lbl])=>lbl===label);
+ const idx=match?target.indexOf(match):0;
+ if(idx<=3)return "Estimasi ±1-2 hari";
+ if(idx<=7)return "Estimasi ±2-4 hari";
+ return "Estimasi ±4-7 hari";
+}
+
+function loadOrders(){
+ try{
+  const raw=localStorage.getItem(STORAGE_KEY);
+  const parsed=raw?JSON.parse(raw):[];
+  return Array.isArray(parsed)?parsed:[];
+ }
+ catch(_){
+  return [];
+ }
+}
+
+function saveOrders(list){
+ try{
+  localStorage.setItem(STORAGE_KEY,JSON.stringify(list));
+ }
+ catch(_){}
+}
+
+let orders=loadOrders();
+let activeTab="all";
+
+function formatTimeStamp(ts){
+ if(!ts)return "-";
+ return new Date(ts).toLocaleString("id-ID",{
+  day:"2-digit",
+  month:"short",
+  hour:"2-digit",
+  minute:"2-digit"
+ });
+}
+
+function renderQueueMenu(){
+ const tbody=document.getElementById("queue-tbody");
+ if(!tbody)return;
+
+ const cntAll=document.getElementById("cnt-all");
+ const cntProses=document.getElementById("cnt-proses");
+ const cntBerhasil=document.getElementById("cnt-berhasil");
+
+ const prosesCount=orders.filter(o=>o.status==="proses").length;
+ const berhasilCount=orders.filter(o=>o.status==="berhasil").length;
+
+ if(cntAll)cntAll.textContent=String(orders.length);
+ if(cntProses)cntProses.textContent=String(prosesCount);
+ if(cntBerhasil)cntBerhasil.textContent=String(berhasilCount);
+ const kpiAll=document.getElementById("kpi-all");
+ const kpiProses=document.getElementById("kpi-proses");
+ const kpiBerhasil=document.getElementById("kpi-berhasil");
+ if(kpiAll)kpiAll.textContent=String(orders.length);
+ if(kpiProses)kpiProses.textContent=String(prosesCount);
+ if(kpiBerhasil)kpiBerhasil.textContent=String(berhasilCount);
+
+ const filtered=orders.filter(o=>{
+  if(activeTab==="proses")return o.status==="proses";
+  if(activeTab==="berhasil")return o.status==="berhasil";
+  return true;
+ });
+
+ tbody.innerHTML="";
+
+ if(filtered.length===0){
+  const tr=document.createElement("tr");
+  const td=document.createElement("td");
+  td.colSpan=3;
+  td.className="empty-msg";
+  td.textContent=
+   activeTab==="all"
+    ?"Belum ada antrean tercatat di perangkat ini."
+    :`Belum ada pesanan dengan status ${activeTab.toUpperCase()}.`;
+  tr.appendChild(td);
+  tbody.appendChild(tr);
+  return;
+ }
+
+ filtered.forEach(item=>{
+  const tr=document.createElement("tr");
+
+  const td1=document.createElement("td");
+  const bQueue=document.createElement("b");
+  bQueue.textContent=item.queue;
+  const smallPkg=document.createElement("div");
+  smallPkg.className="muted";
+  smallPkg.textContent=`${item.service} - ${item.label} (${item.buyer})`;
+  td1.append(bQueue,smallPkg);
+
+  const td2=document.createElement("td");
+  const estDiv=document.createElement("div");
+  estDiv.style.fontWeight="bold";
+  estDiv.textContent=item.estimate;
+  const timeDiv=document.createElement("div");
+  timeDiv.className="muted";
+  timeDiv.textContent="Masuk: "+formatTimeStamp(item.createdAt);
+  if(item.updatedAt){
+   const updDiv=document.createElement("div");
+   updDiv.className="muted";
+   updDiv.textContent="Update: "+formatTimeStamp(item.updatedAt);
+   td2.append(estDiv,timeDiv,updDiv);
+  }
+  else{
+   td2.append(estDiv,timeDiv);
+  }
+
+  const td3=document.createElement("td");
+  const span=document.createElement("span");
+  const st=item.status || "menunggu";
+  span.className="status-badge "+(
+   st==="berhasil"?"st-berhasil":
+   st==="proses"?"st-proses":"st-menunggu"
+  );
+  span.textContent=
+   st==="berhasil"?"BERHASIL":
+   st==="proses"?"PROSES":"MENUNGGU";
+  td3.appendChild(span);
+
+  tr.append(td1,td2,td3);
+  tbody.appendChild(tr);
+ });
+}
+
+function checkQueueByCode(code){
+ const box=document.getElementById("cek-result");
+ if(!box)return;
+
+ const clean=(code || "").trim().toUpperCase();
+ if(!clean){
+  box.innerHTML="Masukkan nomor antrean lalu tekan <b>CEK ANTREAN</b> untuk melihat status &amp; estimasi waktu.";
+  return;
+ }
+
+ const found=orders.find(o=>o.queue.toUpperCase()===clean);
+ if(!found){
+  box.innerHTML=`Nomor antrean <b>${clean}</b> belum ditemukan di data lokal browser. Jika baru diperbarui, tekan <b>PERBARUI STATUS</b>.`;
+  return;
+ }
+
+ const labelStatus=
+  found.status==="berhasil"?"BERHASIL":
+  found.status==="proses"?"PROSES":"MENUNGGU";
+
+ box.innerHTML=
+  `<b>No. Antrean:</b> ${found.queue}<br>`+
+  `<b>Pemesan &amp; Paket:</b> ${found.buyer} · ${found.service} - ${found.label}<br>`+
+  `<b>Estimasi Waktu:</b> ${found.estimate}<br>`+
+  `<b>Status Saat Ini:</b> <b>${labelStatus}</b> (Order: ${formatTimeStamp(found.createdAt)})`;
+}
+
+function applyStatusUpdate(queueCode,newStatus,customEstimate){
+ const clean=(queueCode || "").trim().toUpperCase();
+ if(!clean)return false;
+
+ const idx=orders.findIndex(o=>o.queue.toUpperCase()===clean);
+ if(idx===-1){
+  orders.unshift({
+   queue:clean,
+   service:"JPM Order",
+   label:"Paket Terdaftar",
+   price:0,
+   buyer:"Pelanggan",
+   group:"-",
+   payment:"-",
+   estimate:customEstimate || "Estimasi mengikuti paket",
+   status:newStatus,
+   createdAt:Date.now(),
+   updatedAt:Date.now()
+  });
+ }
+ else{
+  orders[idx].status=newStatus;
+  orders[idx].updatedAt=Date.now();
+  if(customEstimate){
+   orders[idx].estimate=customEstimate;
+  }
+ }
+
+ saveOrders(orders);
+ renderQueueMenu();
+ const currentCheck=document.getElementById("cek-input").value.trim().toUpperCase();
+ if(currentCheck===clean){
+  checkQueueByCode(clean);
+ }
+ return true;
+}
+
+async function syncFromTelegramBot(showFeedback){
+ const box=document.getElementById("cek-result");
+ let offset=0;
+ try{
+  offset=Number(localStorage.getItem(OFFSET_KEY) || "0") || 0;
+ }
+ catch(_){}
+
+ try{
+  const url=`https://api.telegram.org/bot${encodeURIComponent(BOT_TOKEN)}/getUpdates?offset=${offset}&timeout=0&allowed_updates=${encodeURIComponent(JSON.stringify(["callback_query","message"]))}`;
+  const res=await fetch(url);
+  const data=await res.json();
+
+  if(!res.ok || !data.ok){
+   if(showFeedback && box){
+    box.textContent="Gagal memperbarui status: "+(data.description || "Periksa koneksi atau konfigurasi.");
+   }
+   return;
+  }
+
+  let changed=0;
+  let maxUpdateId=offset;
+
+  for(const upd of (data.result || [])){
+   if(typeof upd.update_id==="number" && upd.update_id>=maxUpdateId){
+    maxUpdateId=upd.update_id+1;
+   }
+
+   if(upd.callback_query && upd.callback_query.data){
+    const rawData=String(upd.callback_query.data);
+    // Format callback_data: SET_PROSES|KZ-... atau SET_BERHASIL|KZ-...
+    const parts=rawData.split("|");
+    if(parts.length>=2){
+     const action=parts[0].trim();
+     const qCode=parts[1].trim();
+     const estPart=parts[2]?decodeURIComponent(parts[2]).trim():"";
+
+     if(action==="SET_PROSES"){
+      applyStatusUpdate(qCode,"proses",estPart || undefined);
+      changed++;
+     }
+     else if(action==="SET_BERHASIL"){
+      applyStatusUpdate(qCode,"berhasil",estPart || undefined);
+      changed++;
+     }
+
+     // Jawab callback_query agar tombol di Telegram hilang loading-nya
+     fetch(`https://api.telegram.org/bot${encodeURIComponent(BOT_TOKEN)}/answerCallbackQuery`,{
+      method:"POST",
+      headers:{"Content-Type":"application/json"},
+      body:JSON.stringify({
+       callback_query_id:upd.callback_query.id,
+       text:`Status ${qCode} diperbarui!`
+      })
+     }).catch(()=>{});
+    }
+   }
+   else if(upd.message && upd.message.text){
+    // Opsional: balas pesan admin di Telegram dengan format: /proses KZ-... atau /berhasil KZ-...
+    const txt=String(upd.message.text).trim();
+    const m=txt.match(/^\/(proses|berhasil)\s+(KZ-[A-Z0-9-]+)(?:\s+(.+))?$/i);
+    if(m){
+     const st=m[1].toLowerCase()==="berhasil"?"berhasil":"proses";
+     const qCode=m[2].toUpperCase();
+     const estTxt=m[3]?m[3].trim():undefined;
+     applyStatusUpdate(qCode,st,estTxt);
+     changed++;
+    }
+   }
+  }
+
+  try{
+   localStorage.setItem(OFFSET_KEY,String(maxUpdateId));
+  }
+  catch(_){}
+
+  if(showFeedback && box){
+   box.innerHTML=changed>0
+    ?`Pembaruan selesai: <b>${changed}</b> status pesanan berhasil diperbarui.`
+    :"Pembaruan selesai: belum ada perubahan status baru.";
+  }
+ }
+ catch(_){
+  if(showFeedback && box){
+   box.textContent="Gagal terhubung ke server saat memperbarui status.";
+  }
+ }
+}
+
+let selected=null;
+
+const overlay=document.getElementById("overlay");
+
+function render(list,id,service){
+
+ const body=document.getElementById(id);
+
+ list.forEach(([price,label])=>{
+
+  const tr=document.createElement("tr");
+
+  const td1=document.createElement("td");
+  td1.className="price";
+  td1.textContent=rupiah(price);
+
+  const td2=document.createElement("td");
+  td2.textContent=label;
+
+  const td3=document.createElement("td");
+
+  const btn=document.createElement("button");
+  btn.className="order";
+  btn.type="button";
+  btn.textContent="ORDER";
+
+  btn.addEventListener("click",()=>{
+
+   const now=new Date();
+
+   selected={
+    service,
+    label,
+    price,
+    queue:makeQueue(now),
+    date:now.toLocaleDateString("id-ID",{
+     day:"2-digit",
+     month:"long",
+     year:"numeric"
+    }),
+    estimate:getDefaultEstimate(service,label),
+    createdAt:now.getTime()
+   };
+
+   document.getElementById("queue").textContent=selected.queue;
+   document.getElementById("date").textContent=selected.date;
+   document.getElementById("package").textContent=
+    service+" - "+label;
+   document.getElementById("price").textContent=
+    rupiah(price);
+
+   document.getElementById("order-form").reset();
+
+   const qrisRadio=document.querySelector('input[name="payment"][value="QRIS"]');
+   if(qrisRadio)qrisRadio.checked=true;
+   startGatewayTransaction(selected);
+
+   overlay.classList.add("show");
+   document.body.style.overflow="hidden";
+
+   document.getElementById("buyer").focus();
+  });
+
+  td3.appendChild(btn);
+  tr.append(td1,td2,td3);
+  body.appendChild(tr);
+
+ });
+}
+
+render(target,"target-list","JPM Target Member");
+render(times,"time-list","JPM No Target");
+
+document.querySelectorAll(".queue-tab").forEach(tabBtn=>{
+ tabBtn.addEventListener("click",()=>{
+  document.querySelectorAll(".queue-tab").forEach(b=>b.classList.remove("active"));
+  tabBtn.classList.add("active");
+  activeTab=tabBtn.dataset.tab || "all";
+  renderQueueMenu();
+ });
+});
+
+document.getElementById("cek-btn").addEventListener("click",()=>{
+ checkQueueByCode(document.getElementById("cek-input").value);
+});
+
+document.getElementById("cek-input").addEventListener("keydown",e=>{
+ if(e.key==="Enter"){
+  e.preventDefault();
+  checkQueueByCode(e.target.value);
+ }
+});
+
+document.getElementById("sync-btn").addEventListener("click",()=>{
+ syncFromTelegramBot(true);
+});
+
+renderQueueMenu();
+syncFromTelegramBot(false);
+
+function closeModal(){
+ stopGwPolling();
+ overlay.classList.remove("show");
+ document.body.style.overflow="";
+}
+
+document.getElementById("close")
+ .addEventListener("click",closeModal);
+
+overlay.addEventListener("click",e=>{
+ if(e.target===overlay)closeModal();
+});
+
+document.addEventListener("keydown",e=>{
+ if(e.key==="Escape")closeModal();
+});
+
+document.querySelectorAll('input[name="payment"]')
+.forEach(input=>{
+
+ input.addEventListener("change",()=>{
+
+  const v=input.value;
+  let msg;
+
+  if(v.startsWith("QRIS")){
+   msg="QRIS: minta QR/kode pembayaran dari admin. Website ini belum menghasilkan QRIS dinamis.";
+  }
+  else if(v.includes("085607245064")){
+   msg="Nomor e-wallet yang dicantumkan: 085607245064. Pastikan nomor terdaftar dan nama penerima sesuai sebelum transfer.";
+  }
+  else{
+   msg="Hubungi admin untuk meminta detail transfer resmi sebelum membayar.";
+  }
+
+  if(selected){
+   renderAutoQris(selected.price,selected.queue,selected.service+" - "+selected.label);
+  }
+
+ });
+});
+
+document.getElementById("order-form")
+.addEventListener("submit",async e=>{
+
+ e.preventDefault();
+
+ if(!selected)return;
+
+ if(!gwState.isPaid){
+  alert("Selesaikan pembayaran terlebih dahulu sampai status LUNAS sebelum mengirim pesanan.");
+  return;
+ }
+
+ const buyer=document.getElementById("buyer").value.trim();
+ const groupInput=document.getElementById("group");
+ const group=groupInput.value.trim();
+
+ if(!group){
+  alert("Link grup WhatsApp wajib diisi!");
+  groupInput.focus();
+  return;
+ }
+
+ const payment=document.querySelector(
+  'input[name="payment"]:checked'
+ );
+
+ if(!payment){
+  alert("Pilih metode pembayaran.");
+  return;
+ }
+
+ let parsed;
+
+ try{
+  parsed=new URL(group);
+ }
+ catch(_){
+  alert("Masukkan link grup WhatsApp yang valid.");
+  groupInput.focus();
+  return;
+ }
+
+ if(
+  parsed.hostname!=="chat.whatsapp.com" &&
+  parsed.hostname!=="www.chat.whatsapp.com"
+ ){
+  alert("Gunakan link undangan grup WhatsApp (chat.whatsapp.com).");
+  groupInput.focus();
+  return;
+ }
+
+ const msg=[
+
+  "HALO KEMTZY STORE, SAYA MAU ORDER JPM",
+  "",
+
+  "Nomor antrean: "+selected.queue,
+  "Tanggal order: "+selected.date,
+  "Layanan: "+selected.service,
+  "Paket / jumlah order: "+selected.label,
+  "Nominal: "+rupiah(selected.price),
+  "Estimasi: "+selected.estimate,
+  "Nama pemesan: "+buyer,
+  "Link grup: "+group,
+  "Metode pembayaran: "+payment.value,
+
+  "",
+
+  "Mohon konfirmasi detail pesanan dan pembayaran sebelum saya transfer."
+
+ ].join("\n");
+
+ const submitBtn=document.getElementById("submit-btn");
+ const originalText=submitBtn.textContent;
+ submitBtn.disabled=true;
+ submitBtn.classList.add("is-sending");submitBtn.textContent="MENGIRIM PESANAN...";
+
+ try{
+  const res=await fetch(
+   `https://api.telegram.org/bot${encodeURIComponent(BOT_TOKEN)}/sendMessage`,
+   {
+    method:"POST",
+    headers:{"Content-Type":"application/json"},
+    body:JSON.stringify({
+     chat_id:CHAT_ID,
+     text:msg,
+     reply_markup:{
+      inline_keyboard:[[
+       {text:"🔄 Set PROSES",callback_data:"SET_PROSES|"+selected.queue},
+       {text:"✅ Set BERHASIL",callback_data:"SET_BERHASIL|"+selected.queue}
+      ]]
+     }
+    })
+   }
+  );
+
+  const data=await res.json();
+
+  if(res.ok && data.ok){
+   orders.unshift({
+    queue:selected.queue,
+    service:selected.service,
+    label:selected.label,
+    price:selected.price,
+    buyer,
+    group,
+    payment:payment.value,
+    estimate:selected.estimate,
+    status:"menunggu",
+    createdAt:selected.createdAt,
+    updatedAt:null
+   });
+   saveOrders(orders);
+   renderQueueMenu();
+   document.getElementById("cek-input").value=selected.queue;
+   checkQueueByCode(selected.queue);
+
+   alert("Pesanan berhasil dikirim! Nomor antrean: "+selected.queue);
+   closeModal();
+  }
+  else{
+   alert("Gagal mengirim pesanan: "+(data.description || "Periksa koneksi atau konfigurasi."));
+  }
+ }
+ catch(_){
+  alert("Terjadi kesalahan jaringan saat mengirim pesanan.");
+ }
+ finally{
+  submitBtn.disabled=false;
+  submitBtn.classList.remove("is-sending");submitBtn.textContent=originalText;
+ }
+
+});
+
+(function initLandingFlow(){
+ const enterBtn=document.getElementById("enter-store-btn");
+ const backBtn=document.getElementById("back-landing-btn");
+
+ function showFullStore(scrollTargetSelector){
+  document.body.classList.remove("landing-mode");
+  if(scrollTargetSelector){
+   setTimeout(()=>{
+    const el=document.querySelector(scrollTargetSelector);
+    if(el){
+     el.scrollIntoView({behavior:"smooth",block:"start"});
+    }
+   },40);
+  }
+ }
+
+ if(enterBtn){
+  enterBtn.addEventListener("click",e=>{
+   e.preventDefault();
+   showFullStore("#harga");
+  });
+ }
+
+ if(backBtn){
+  backBtn.addEventListener("click",e=>{
+   e.preventDefault();
+   document.body.classList.add("landing-mode");
+   window.scrollTo({top:0,behavior:"smooth"});
+  });
+ }
+
+ // Jika pengguna langsung membuka URL dengan hash (#harga, #antrean, dll), tampilkan halaman penuh
+ if(window.location.hash && window.location.hash!=="#"){
+  showFullStore(window.location.hash);
+ }
+})();
+
+
+function crc16Ccitt(str){
+ let crc=0xFFFF;
+ for(let i=0;i<str.length;i++){
+  crc^=(str.charCodeAt(i) & 0xFF) << 8;
+  for(let b=0;b<8;b++){
+   if((crc & 0x8000)!==0){
+    crc=((crc << 1) ^ 0x1021) & 0xFFFF;
+   }
+   else{
+    crc=(crc << 1) & 0xFFFF;
+   }
+  }
+ }
+ return crc.toString(16).toUpperCase().padStart(4,"0");
+}
+
+function tlv(id,val){
+ const s=String(val);
+ return String(id).padStart(2,"0")+String(s.length).padStart(2,"0")+s;
+}
+
+function buildQrisPayload(amount,queueCode){
+ const amtStr=String(Math.max(0,Math.round(Number(amount)||0)));
+ const merchantInfo=tlv("00","ID.KEMTZYSTORE.WWW")+tlv("01",queueCode || "ORDER");
+ const bodyWithoutCrc=
+  tlv("00","01")+
+  tlv("01","12")+
+  tlv("26",merchantInfo)+
+  tlv("52","5999")+
+  tlv("53","360")+
+  tlv("54",amtStr)+
+  tlv("58","ID")+
+  tlv("59","KEMTZY STORE")+
+  tlv("60","MAGETAN")+
+  tlv("62",tlv("01",queueCode || "ORDER"))+
+  "6304";
+ return bodyWithoutCrc+crc16Ccitt(bodyWithoutCrc);
+}
+
+// QR Code generator (Mode Byte, Error Correction Level L, Versions 1..10)
+const QR_GF_EXP=new Array(512);
+const QR_GF_LOG=new Array(256);
+(function initQrGf(){
+ let x=1;
+ for(let i=0;i<255;i++){
+  QR_GF_EXP[i]=x;
+  QR_GF_LOG[x]=i;
+  x<<=1;
+  if(x & 0x100)x^=0x11D;
+ }
+ for(let i=255;i<512;i++){
+  QR_GF_EXP[i]=QR_GF_EXP[i-255];
+ }
+})();
+
+function qrPolyMul(p,q){
+ const res=new Array(p.length+q.length-1).fill(0);
+ for(let i=0;i<p.length;i++){
+  for(let j=0;j<q.length;j++){
+   res[i+j]^=QR_GF_EXP[(QR_GF_LOG[p[i]]+QR_GF_LOG[q[j]])%255];
+  }
+ }
+ return res;
+}
+
+function qrGeneratorPoly(ecLen){
+ let g=[1];
+ for(let i=0;i<ecLen;i++){
+  g=qrPolyMul(g,[1,QR_GF_EXP[i]]);
+ }
+ return g;
+}
+
+function qrCalcEc(data,ecLen){
+ const gen=qrGeneratorPoly(ecLen);
+ const buf=data.slice().concat(new Array(ecLen).fill(0));
+ for(let i=0;i<data.length;i++){
+  const factor=buf[i];
+  if(factor!==0){
+   for(let j=0;j<gen.length;j++){
+    buf[i+j]^=QR_GF_EXP[(QR_GF_LOG[factor]+QR_GF_LOG[gen[j]])%255];
+   }
+  }
+ }
+ return buf.slice(data.length);
+}
+
+const QR_CAP_L=[0,17,32,53,78,106,134,154,192,230,271];
+const QR_EC_L=[0,7,10,15,20,26,18,20,24,30,18];
+const QR_ALIGN_POS=[
+ [],
+ [],
+ [6,18],
+ [6,22],
+ [6,26],
+ [6,30],
+ [6,34],
+ [6,22,38],
+ [6,24,42],
+ [6,26,46],
+ [6,28,50]
+];
+
+function buildQrMatrix(text){
+ const bytes=[];
+ for(let i=0;i<text.length;i++){
+  const c=text.charCodeAt(i);
+  if(c<0x80)bytes.push(c);
+  else if(c<0x800){bytes.push(0xC0|(c>>6),0x80|(c & 0x3F));}
+  else{bytes.push(0xE0|(c>>12),0x80|((c>>6)&0x3F),0x80|(c & 0x3F));}
+ }
+
+ let version=1;
+ while(version<=10 && QR_CAP_L[version]<bytes.length)version++;
+ if(version>10)version=10;
+
+ const size=version*4+17;
+ const bits=[];
+ const pushBits=(val,len)=>{
+  for(let i=len-1;i>=0;i--)bits.push((val>>i)&1);
+ };
+
+ // Byte mode (0100) + character count
+ pushBits(0b0100,4);
+ const countLen=version<10?8:16;
+ pushBits(bytes.length,countLen);
+ for(const b of bytes)pushBits(b,8);
+
+ const ecLen=QR_EC_L[version];
+ const totalCodewords=Math.floor((size*size)/8);
+ const dataCodewords=Math.max(1,totalCodewords-ecLen);
+ const maxBits=dataCodewords*8;
+
+ pushBits(0,Math.min(4,maxBits-bits.length));
+ while(bits.length%8!==0 && bits.length<maxBits)bits.push(0);
+
+ const padBytes=[0xEC,0x11];
+ let padIdx=0;
+ while(bits.length+8<=maxBits){
+  pushBits(padBytes[padIdx%2],8);
+  padIdx++;
+ }
+
+ const cw=[];
+ for(let i=0;i+8<=bits.length;i+=8){
+  let val=0;
+  for(let j=0;j<8;j++)val=(val<<1)|bits[i+j];
+  cw.push(val);
+ }
+ const finalData=cw.slice(0,dataCodewords);
+ const ecWords=qrCalcEc(finalData,ecLen);
+ const allCw=finalData.concat(ecWords);
+
+ const grid=Array.from({length:size},()=>new Array(size).fill(null));
+ const reserved=Array.from({length:size},()=>new Array(size).fill(false));
+
+ const placeFinder=(r0,c0)=>{
+  for(let r=-1;r<=7;r++){
+   for(let c=-1;c<=7;c++){
+    const rr=r0+r,cc=c0+c;
+    if(rr<0||cc<0||rr>=size||cc>=size)continue;
+    const isBlack=(r>=0&&r<=6&&(c===0||c===6))||(c>=0&&c<=6&&(r===0||r===6))||(r>=2&&r<=4&&c>=2&&c<=4);
+    grid[rr][cc]=isBlack?1:0;
+    reserved[rr][cc]=true;
+   }
+  }
+ };
+ placeFinder(0,0);
+ placeFinder(0,size-7);
+ placeFinder(size-7,0);
+
+ const aligns=QR_ALIGN_POS[version]||[];
+ for(const ar of aligns){
+  for(const ac of aligns){
+   if(reserved[ar][ac])continue;
+   for(let r=-2;r<=2;r++){
+    for(let c=-2;c<=2;c++){
+     const rr=ar+r,cc=ac+c;
+     if(rr<0||cc<0||rr>=size||cc>=size||reserved[rr][cc])continue;
+     const isBlack=Math.abs(r)===2||Math.abs(c)===2||(r===0&&c===0);
+     grid[rr][cc]=isBlack?1:0;
+     reserved[rr][cc]=true;
+    }
+   }
+  }
+ }
+
+ for(let i=8;i<size-8;i++){
+  if(!reserved[6][i]){grid[6][i]=i%2===0?1:0;reserved[6][i]=true;}
+  if(!reserved[i][6]){grid[i][6]=i%2===0?1:0;reserved[i][6]=true;}
+ }
+
+ grid[size-8][8]=1;
+ reserved[size-8][8]=true;
+
+ // Reserve format info cells
+ for(let i=0;i<8;i++){
+  reserved[8][i]=true;
+  reserved[8][size-1-i]=true;
+  reserved[i][8]=true;
+  reserved[size-1-i][8]=true;
+ }
+ reserved[8][8]=true;
+
+ let bitPos=0;
+ let dir=-1;
+ for(let col=size-1;col>0;col-=2){
+  if(col===6)col=5;
+  for(let step=0;step<size;step++){
+   const row=dir===-1?(size-1-step):step;
+   for(let dx=0;dx<2;dx++){
+    const c=col-dx;
+    if(reserved[row][c])continue;
+    let bit=0;
+    if(bitPos<allCw.length*8){
+     const cwIndex=Math.floor(bitPos/8);
+     const bitInCw=7-(bitPos%8);
+     bit=(allCw[cwIndex]>>bitInCw)&1;
+     bitPos++;
+    }
+    grid[row][c]=bit;
+   }
+  }
+  dir*=-1;
+ }
+
+ // Apply mask 0 ((row + col) % 2 === 0)
+ for(let r=0;r<size;r++){
+  for(let c=0;c<size;c++){
+   if(!reserved[r][c] && ((r+c)%2===0)){
+    grid[r][c]^=1;
+   }
+  }
+ }
+
+ // Format bits for ECL L (01) and mask 0 (000) -> 5-bit BCH: 01000 -> format bits 111011111000100
+ const fmtBits=[1,1,1,0,1,1,1,1,1,0,0,0,1,0,0];
+ for(let i=0;i<6;i++)grid[8][i]=fmtBits[i];
+ grid[8][7]=fmtBits[6];
+ grid[8][8]=fmtBits[7];
+ grid[7][8]=fmtBits[8];
+ for(let i=9;i<15;i++)grid[14-i][8]=fmtBits[i];
+
+ for(let i=0;i<8;i++)grid[size-1-i][8]=fmtBits[i];
+ for(let i=8;i<15;i++)grid[8][size-15+i]=fmtBits[i];
+
+ return {grid,size};
+}
+
+function renderAutoQris(amount,queueCode,packageLabel){
+ const amtEl=document.getElementById("qris-amount-text");
+ const metaEl=document.getElementById("qris-meta-text");
+ const payloadEl=document.getElementById("qris-payload-text");
+ const canvas=document.getElementById("qris-canvas");
+ if(!canvas)return;
+
+ const cleanAmt=Math.max(0,Math.round(Number(amount)||0));
+ const payload=buildQrisPayload(cleanAmt,queueCode);
+
+ if(amtEl)amtEl.textContent="Nominal QRIS: "+rupiah(cleanAmt);
+ if(metaEl)metaEl.textContent=`Paket: ${packageLabel || "-"} · Antrean: ${queueCode || "-"}`;
+ if(payloadEl)payloadEl.textContent=payload;
+
+ const {grid,size}=buildQrMatrix(payload);
+ const ctx=canvas.getContext("2d");
+ if(!ctx)return;
+
+ const quiet=4;
+ const totalCells=size+quiet*2;
+ const cellPx=Math.max(2,Math.floor(canvas.width/totalCells));
+ const drawSize=cellPx*totalCells;
+ const offsetX=Math.floor((canvas.width-drawSize)/2);
+ const offsetY=Math.floor((canvas.height-drawSize)/2);
+
+ ctx.fillStyle="#ffffff";
+ ctx.fillRect(0,0,canvas.width,canvas.height);
+
+ ctx.fillStyle="#041238";
+ for(let r=0;r<size;r++){
+  for(let c=0;c<size;c++){
+   if(grid[r][c]===1){
+    ctx.fillRect(
+     offsetX+(c+quiet)*cellPx,
+     offsetY+(r+quiet)*cellPx,
+     cellPx,
+     cellPx
+    );
+   }
+  }
+ }
+}
+
+const copyQrisBtn=document.getElementById("copy-qris-btn");
+if(copyQrisBtn){
+ copyQrisBtn.addEventListener("click",()=>{
+  const codeText=document.getElementById("qris-payload-text")?.textContent || "";
+  if(!codeText || codeText==="-")return;
+  if(navigator.clipboard && navigator.clipboard.writeText){
+   navigator.clipboard.writeText(codeText).then(()=>{
+    alert("Kode QRIS sesuai nominal berhasil disalin!");
+   }).catch(()=>{
+    alert("Kode QRIS: "+codeText);
+   });
+  }
+  else{
+   alert("Kode QRIS: "+codeText);
+  }
+ });
+}
+
+
+const GATEWAY_CONFIG = {
+ createUrl: "/api/payment/create",
+ statusUrl: "/api/payment/status",
+ paidStatuses: ["PAID", "SETTLEMENT", "SUCCESS", "LUNAS", "COMPLETED"]
+};
+
+const gwState = {
+ ref: "",
+ isPaid: false,
+ timer: null,
+ backendAvailable: true
+};
+
+function setOrderButtonUnlocked(unlocked){
+ gwState.isPaid = Boolean(unlocked);
+ const btn = document.getElementById("submit-btn");
+ const banner = document.getElementById("gw-status-banner");
+ const label = document.getElementById("gw-status-label");
+ const refEl = document.getElementById("gw-ref-label");
+
+ if(btn) btn.disabled = !gwState.isPaid;
+ if(banner) banner.classList.toggle("paid", gwState.isPaid);
+ if(label){
+  label.textContent = gwState.isPaid
+   ? "Status Bayar: LUNAS (Tombol KIRIM PESANAN terbuka)"
+   : "Status Bayar: MENUNGGU PEMBAYARAN (Tombol pesan terkunci)";
+ }
+ if(refEl){
+  refEl.textContent = "Ref: " + (gwState.ref || "-");
+ }
+}
+
+function stopGwPolling(){
+ if(gwState.timer){
+  clearInterval(gwState.timer);
+  gwState.timer = null;
+ }
+}
+
+function drawQrStringToCanvas(qrText){
+ const payloadEl = document.getElementById("qris-payload-text");
+ const canvas = document.getElementById("qris-canvas");
+ if(payloadEl) payloadEl.textContent = qrText;
+ if(!canvas) return;
+ const ctx = canvas.getContext("2d");
+ if(!ctx) return;
+
+ const {grid, size} = buildQrMatrix(qrText);
+ const quiet = 4;
+ const totalCells = size + quiet * 2;
+ const cellPx = Math.max(2, Math.floor(canvas.width / totalCells));
+ const drawSize = cellPx * totalCells;
+ const offsetX = Math.floor((canvas.width - drawSize) / 2);
+ const offsetY = Math.floor((canvas.height - drawSize) / 2);
+
+ ctx.fillStyle = "#ffffff";
+ ctx.fillRect(0, 0, canvas.width, canvas.height);
+ ctx.fillStyle = "#041238";
+ for(let r = 0; r < size; r++){
+  for(let c = 0; c < size; c++){
+   if(grid[r][c] === 1){
+    ctx.fillRect(offsetX + (c + quiet) * cellPx, offsetY + (r + quiet) * cellPx, cellPx, cellPx);
+   }
+  }
+ }
+}
+
+function isPaidStatusValue(val){
+ const norm = String(val || "").trim().toUpperCase();
+ return GATEWAY_CONFIG.paidStatuses.includes(norm);
+}
+
+function clearQrisForForcePay(orderObj, messageText){
+ const amtEl = document.getElementById("qris-amount-text");
+ const metaEl = document.getElementById("qris-meta-text");
+ const payloadEl = document.getElementById("qris-payload-text");
+ const canvas = document.getElementById("qris-canvas");
+ if(amtEl) amtEl.textContent = "Nominal ForcePay: " + rupiah(orderObj.price);
+ if(metaEl) metaEl.textContent = messageText;
+ if(payloadEl) payloadEl.textContent = "Menunggu data QRIS dari ForcePay...";
+ if(canvas){
+  const ctx = canvas.getContext("2d");
+  if(ctx){
+   ctx.fillStyle = "#ffffff";
+   ctx.fillRect(0, 0, canvas.width, canvas.height);
+   ctx.fillStyle = "#48617e";
+   ctx.font = "bold 12px Arial, sans-serif";
+   ctx.textAlign = "center";
+   ctx.fillText("QRIS FORCEPAY", canvas.width / 2, canvas.height / 2 - 8);
+   ctx.font = "11px Arial, sans-serif";
+   ctx.fillText(messageText.slice(0, 34), canvas.width / 2, canvas.height / 2 + 12);
+  }
+ }
+}
+
+async function startGatewayTransaction(orderObj){
+ stopGwPolling();
+ gwState.ref = orderObj.queue;
+ gwState.backendAvailable = true;
+ setOrderButtonUnlocked(false);
+
+ clearQrisForForcePay(orderObj, "Menghubungi ForcePay...");
+ const metaEl = document.getElementById("qris-meta-text");
+
+ if(!GATEWAY_CONFIG.createUrl){
+  gwState.backendAvailable = false;
+  clearQrisForForcePay(orderObj, "GATEWAY_CONFIG.createUrl belum diisi.");
+  return;
+ }
+
+ try{
+  const res = await fetch(GATEWAY_CONFIG.createUrl, {
+   method: "POST",
+   headers: { "Content-Type": "application/json" },
+   body: JSON.stringify({
+    order_id: orderObj.queue,
+    amount: orderObj.price,
+    service: orderObj.service,
+    package: orderObj.label
+   })
+  });
+  const data = await res.json().catch(() => ({}));
+  if(res.ok && data && data.ok !== false){
+   const payload = data.data || data;
+   if(payload.invoice_id || payload.reference || payload.ref || payload.order_id){
+    gwState.ref = String(payload.invoice_id || payload.reference || payload.ref || payload.order_id);
+    const refEl = document.getElementById("gw-ref-label");
+    if(refEl) refEl.textContent = "Ref: " + gwState.ref;
+   }
+   const qrStr = payload.qr_string || payload.qr_code || payload.qris_string || payload.qr_payload;
+   if(qrStr && String(qrStr).trim() !== ""){
+    drawQrStringToCanvas(String(qrStr).trim());
+    if(metaEl){
+     metaEl.textContent = `QRIS ForcePay aktif · Paket: ${orderObj.service} - ${orderObj.label}`;
+    }
+   }
+   else{
+    clearQrisForForcePay(orderObj, data.message || "Respons ForcePay tidak menyertakan string QR.");
+   }
+   if(isPaidStatusValue(payload.status)){
+    setOrderButtonUnlocked(true);
+    return;
+   }
+   startGwPolling();
+  }
+  else{
+   gwState.backendAvailable = false;
+   const errMsg = (data && data.message) || "ForcePay gagal membuat deposit.";
+   clearQrisForForcePay(orderObj, errMsg);
+  }
+ }
+ catch(_){
+  gwState.backendAvailable = false;
+  clearQrisForForcePay(orderObj, "Backend ForcePay belum aktif / URL belum sesuai.");
+ }
+}
+
+async function checkGatewayPayment(notifyPending){
+ if(!selected) return;
+ if(!GATEWAY_CONFIG.statusUrl || !gwState.backendAvailable){
+  if(notifyPending && !gwState.isPaid){
+   alert("Server gateway belum terhubung. Pastikan backend server.js berjalan dan URL API sudah sesuai.");
+  }
+  return;
+ }
+
+ try{
+  const sep = GATEWAY_CONFIG.statusUrl.includes("?") ? "&" : "?";
+  const url = `${GATEWAY_CONFIG.statusUrl}${sep}ref=${encodeURIComponent(gwState.ref || selected.queue)}`;
+  const res = await fetch(url);
+  const data = await res.json();
+  const payload = (data && data.data) || data || {};
+  if(res.ok && isPaidStatusValue(payload.status)){
+   stopGwPolling();
+   setOrderButtonUnlocked(true);
+  }
+  else if(notifyPending){
+   alert("Pembayaran belum berstatus LUNAS.");
+  }
+ }
+ catch(_){
+  gwState.backendAvailable = false;
+  if(notifyPending){
+   alert("Gagal menghubungi endpoint status pembayaran.");
+  }
+ }
+}
+
+function startGwPolling(){
+ stopGwPolling();
+ gwState.timer = setInterval(()=>{
+  if(!overlay.classList.contains("show") || gwState.isPaid || !gwState.backendAvailable){
+   stopGwPolling();
+   return;
+  }
+  checkGatewayPayment(false);
+ }, 4000);
+}
+
+const gwCheckBtn = document.getElementById("gw-check-btn");
+if(gwCheckBtn){
+ gwCheckBtn.addEventListener("click", ()=> checkGatewayPayment(true));
+}
+
+
+</script>
+
+</body>
+</html>
